@@ -1,0 +1,6 @@
+{
+  "name": "AIRIUM",
+  "description": "가정방문 에어컨 분해 세척 전문 서비스 에어리움(AIRIUM) 예약 및 관리 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
